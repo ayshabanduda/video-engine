@@ -1,0 +1,44 @@
+{
+  "name": "video-engine",
+  "version": "1.0.0",
+  "description": "Reference-guided, voiceover-synced animated video engine built with Remotion",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "analyze:ref": "tsx scripts/analyze-reference.ts",
+    "sync:audio": "tsx scripts/sync-voiceover.ts",
+    "new:project": "tsx scripts/new-project.ts",
+    "render:project": "tsx scripts/render-project.ts",
+    "render:demo": "tsx scripts/render-project.ts demo-explainer",
+    "generate:demo-audio": "tsx scripts/generate-demo-audio.ts",
+    "list:compositions": "remotion compositions src/index.ts"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/google-fonts": "4.0.551",
+    "@remotion/lottie": "4.0.551",
+    "@remotion/media-utils": "4.0.551",
+    "@remotion/motion-blur": "4.0.551",
+    "@remotion/noise": "4.0.551",
+    "@remotion/paths": "4.0.551",
+    "@remotion/shapes": "4.0.551",
+    "@remotion/transitions": "4.0.551",
+    "@remotion/zod-types": "4.0.551",
+    "lottie-web": "^5.12.2",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "remotion": "4.0.551",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}

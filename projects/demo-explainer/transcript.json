@@ -1,0 +1,748 @@
+{
+  "language": "en",
+  "durationMs": 15500,
+  "sourceAudio": "audio/demo-explainer/voiceover.wav",
+  "segments": [
+    {
+      "id": "seg-1",
+      "text": "Turn any reference video style into clean, voiceover synced animation.",
+      "startMs": 0,
+      "endMs": 2782,
+      "emphasisWords": []
+    },
+    {
+      "id": "seg-2",
+      "text": "First analyze your reference style, next sync your voiceover beats, and Remotion renders crisp motion graphics.",
+      "startMs": 3309,
+      "endMs": 6613,
+      "emphasisWords": []
+    },
+    {
+      "id": "seg-3",
+      "text": "Every cut uses zero drift transitions, word level karaoke captions, and a live audio reactive waveform.",
+      "startMs": 7109,
+      "endMs": 10499,
+      "emphasisWords": []
+    },
+    {
+      "id": "seg-4",
+      "text": "Achieve one hundred percent deterministic frame accuracy across landscape and vertical shorts.",
+      "startMs": 11010,
+      "endMs": 13091,
+      "emphasisWords": []
+    },
+    {
+      "id": "seg-5",
+      "text": "Drop your reference video and voiceover to generate your next animated video.",
+      "startMs": 13510,
+      "endMs": 15088,
+      "emphasisWords": []
+    }
+  ],
+  "words": [
+    {
+      "text": "Turn",
+      "startMs": 0,
+      "endMs": 189,
+      "timestampMs": 95,
+      "confidence": 0.9
+    },
+    {
+      "text": " any",
+      "startMs": 189,
+      "endMs": 330,
+      "timestampMs": 260,
+      "confidence": 0.9
+    },
+    {
+      "text": " reference",
+      "startMs": 330,
+      "endMs": 754,
+      "timestampMs": 542,
+      "confidence": 0.9
+    },
+    {
+      "text": " video",
+      "startMs": 754,
+      "endMs": 990,
+      "timestampMs": 872,
+      "confidence": 0.9
+    },
+    {
+      "text": " style",
+      "startMs": 990,
+      "endMs": 1226,
+      "timestampMs": 1108,
+      "confidence": 0.9
+    },
+    {
+      "text": " into",
+      "startMs": 1226,
+      "endMs": 1415,
+      "timestampMs": 1321,
+      "confidence": 0.9
+    },
+    {
+      "text": " clean,",
+      "startMs": 1415,
+      "endMs": 1650,
+      "timestampMs": 1533,
+      "confidence": 0.9
+    },
+    {
+      "text": " voiceover",
+      "startMs": 1650,
+      "endMs": 2075,
+      "timestampMs": 1863,
+      "confidence": 0.9
+    },
+    {
+      "text": " synced",
+      "startMs": 2075,
+      "endMs": 2358,
+      "timestampMs": 2217,
+      "confidence": 0.9
+    },
+    {
+      "text": " animation.",
+      "startMs": 2358,
+      "endMs": 2782,
+      "timestampMs": 2570,
+      "confidence": 0.9
+    },
+    {
+      "text": " First",
+      "startMs": 3309,
+      "endMs": 3487,
+      "timestampMs": 3398,
+      "confidence": 0.9
+    },
+    {
+      "text": " analyze",
+      "startMs": 3487,
+      "endMs": 3735,
+      "timestampMs": 3611,
+      "confidence": 0.9
+    },
+    {
+      "text": " your",
+      "startMs": 3735,
+      "endMs": 3877,
+      "timestampMs": 3806,
+      "confidence": 0.9
+    },
+    {
+      "text": " reference",
+      "startMs": 3877,
+      "endMs": 4197,
+      "timestampMs": 4037,
+      "confidence": 0.9
+    },
+    {
+      "text": " style,",
+      "startMs": 4197,
+      "endMs": 4375,
+      "timestampMs": 4286,
+      "confidence": 0.9
+    },
+    {
+      "text": " next",
+      "startMs": 4375,
+      "endMs": 4517,
+      "timestampMs": 4446,
+      "confidence": 0.9
+    },
+    {
+      "text": " sync",
+      "startMs": 4517,
+      "endMs": 4659,
+      "timestampMs": 4588,
+      "confidence": 0.9
+    },
+    {
+      "text": " your",
+      "startMs": 4659,
+      "endMs": 4801,
+      "timestampMs": 4730,
+      "confidence": 0.9
+    },
+    {
+      "text": " voiceover",
+      "startMs": 4801,
+      "endMs": 5121,
+      "timestampMs": 4961,
+      "confidence": 0.9
+    },
+    {
+      "text": " beats,",
+      "startMs": 5121,
+      "endMs": 5299,
+      "timestampMs": 5210,
+      "confidence": 0.9
+    },
+    {
+      "text": " and",
+      "startMs": 5299,
+      "endMs": 5405,
+      "timestampMs": 5352,
+      "confidence": 0.9
+    },
+    {
+      "text": " Remotion",
+      "startMs": 5405,
+      "endMs": 5689,
+      "timestampMs": 5547,
+      "confidence": 0.9
+    },
+    {
+      "text": " renders",
+      "startMs": 5689,
+      "endMs": 5938,
+      "timestampMs": 5814,
+      "confidence": 0.9
+    },
+    {
+      "text": " crisp",
+      "startMs": 5938,
+      "endMs": 6116,
+      "timestampMs": 6027,
+      "confidence": 0.9
+    },
+    {
+      "text": " motion",
+      "startMs": 6116,
+      "endMs": 6329,
+      "timestampMs": 6223,
+      "confidence": 0.9
+    },
+    {
+      "text": " graphics.",
+      "startMs": 6329,
+      "endMs": 6613,
+      "timestampMs": 6471,
+      "confidence": 0.9
+    },
+    {
+      "text": " Every",
+      "startMs": 7109,
+      "endMs": 7306,
+      "timestampMs": 7208,
+      "confidence": 0.9
+    },
+    {
+      "text": " cut",
+      "startMs": 7306,
+      "endMs": 7424,
+      "timestampMs": 7365,
+      "confidence": 0.9
+    },
+    {
+      "text": " uses",
+      "startMs": 7424,
+      "endMs": 7582,
+      "timestampMs": 7503,
+      "confidence": 0.9
+    },
+    {
+      "text": " zero",
+      "startMs": 7582,
+      "endMs": 7740,
+      "timestampMs": 7661,
+      "confidence": 0.9
+    },
+    {
+      "text": " drift",
+      "startMs": 7740,
+      "endMs": 7937,
+      "timestampMs": 7839,
+      "confidence": 0.9
+    },
+    {
+      "text": " transitions,",
+      "startMs": 7937,
+      "endMs": 8370,
+      "timestampMs": 8154,
+      "confidence": 0.9
+    },
+    {
+      "text": " word",
+      "startMs": 8370,
+      "endMs": 8528,
+      "timestampMs": 8449,
+      "confidence": 0.9
+    },
+    {
+      "text": " level",
+      "startMs": 8528,
+      "endMs": 8725,
+      "timestampMs": 8627,
+      "confidence": 0.9
+    },
+    {
+      "text": " karaoke",
+      "startMs": 8725,
+      "endMs": 9001,
+      "timestampMs": 8863,
+      "confidence": 0.9
+    },
+    {
+      "text": " captions,",
+      "startMs": 9001,
+      "endMs": 9316,
+      "timestampMs": 9159,
+      "confidence": 0.9
+    },
+    {
+      "text": " and",
+      "startMs": 9316,
+      "endMs": 9435,
+      "timestampMs": 9376,
+      "confidence": 0.9
+    },
+    {
+      "text": " a",
+      "startMs": 9435,
+      "endMs": 9514,
+      "timestampMs": 9475,
+      "confidence": 0.9
+    },
+    {
+      "text": " live",
+      "startMs": 9514,
+      "endMs": 9671,
+      "timestampMs": 9593,
+      "confidence": 0.9
+    },
+    {
+      "text": " audio",
+      "startMs": 9671,
+      "endMs": 9868,
+      "timestampMs": 9770,
+      "confidence": 0.9
+    },
+    {
+      "text": " reactive",
+      "startMs": 9868,
+      "endMs": 10184,
+      "timestampMs": 10026,
+      "confidence": 0.9
+    },
+    {
+      "text": " waveform.",
+      "startMs": 10184,
+      "endMs": 10499,
+      "timestampMs": 10342,
+      "confidence": 0.9
+    },
+    {
+      "text": " Achieve",
+      "startMs": 11010,
+      "endMs": 11188,
+      "timestampMs": 11099,
+      "confidence": 0.9
+    },
+    {
+      "text": " one",
+      "startMs": 11188,
+      "endMs": 11264,
+      "timestampMs": 11226,
+      "confidence": 0.9
+    },
+    {
+      "text": " hundred",
+      "startMs": 11264,
+      "endMs": 11441,
+      "timestampMs": 11353,
+      "confidence": 0.9
+    },
+    {
+      "text": " percent",
+      "startMs": 11441,
+      "endMs": 11619,
+      "timestampMs": 11530,
+      "confidence": 0.9
+    },
+    {
+      "text": " deterministic",
+      "startMs": 11619,
+      "endMs": 11949,
+      "timestampMs": 11784,
+      "confidence": 0.9
+    },
+    {
+      "text": " frame",
+      "startMs": 11949,
+      "endMs": 12076,
+      "timestampMs": 12013,
+      "confidence": 0.9
+    },
+    {
+      "text": " accuracy",
+      "startMs": 12076,
+      "endMs": 12279,
+      "timestampMs": 12178,
+      "confidence": 0.9
+    },
+    {
+      "text": " across",
+      "startMs": 12279,
+      "endMs": 12431,
+      "timestampMs": 12355,
+      "confidence": 0.9
+    },
+    {
+      "text": " landscape",
+      "startMs": 12431,
+      "endMs": 12660,
+      "timestampMs": 12546,
+      "confidence": 0.9
+    },
+    {
+      "text": " and",
+      "startMs": 12660,
+      "endMs": 12736,
+      "timestampMs": 12698,
+      "confidence": 0.9
+    },
+    {
+      "text": " vertical",
+      "startMs": 12736,
+      "endMs": 12939,
+      "timestampMs": 12838,
+      "confidence": 0.9
+    },
+    {
+      "text": " shorts.",
+      "startMs": 12939,
+      "endMs": 13091,
+      "timestampMs": 13015,
+      "confidence": 0.9
+    },
+    {
+      "text": " Drop",
+      "startMs": 13510,
+      "endMs": 13607,
+      "timestampMs": 13559,
+      "confidence": 0.9
+    },
+    {
+      "text": " your",
+      "startMs": 13607,
+      "endMs": 13704,
+      "timestampMs": 13656,
+      "confidence": 0.9
+    },
+    {
+      "text": " reference",
+      "startMs": 13704,
+      "endMs": 13923,
+      "timestampMs": 13814,
+      "confidence": 0.9
+    },
+    {
+      "text": " video",
+      "startMs": 13923,
+      "endMs": 14044,
+      "timestampMs": 13984,
+      "confidence": 0.9
+    },
+    {
+      "text": " and",
+      "startMs": 14044,
+      "endMs": 14117,
+      "timestampMs": 14081,
+      "confidence": 0.9
+    },
+    {
+      "text": " voiceover",
+      "startMs": 14117,
+      "endMs": 14335,
+      "timestampMs": 14226,
+      "confidence": 0.9
+    },
+    {
+      "text": " to",
+      "startMs": 14335,
+      "endMs": 14384,
+      "timestampMs": 14360,
+      "confidence": 0.9
+    },
+    {
+      "text": " generate",
+      "startMs": 14384,
+      "endMs": 14578,
+      "timestampMs": 14481,
+      "confidence": 0.9
+    },
+    {
+      "text": " your",
+      "startMs": 14578,
+      "endMs": 14675,
+      "timestampMs": 14627,
+      "confidence": 0.9
+    },
+    {
+      "text": " next",
+      "startMs": 14675,
+      "endMs": 14772,
+      "timestampMs": 14724,
+      "confidence": 0.9
+    },
+    {
+      "text": " animated",
+      "startMs": 14772,
+      "endMs": 14967,
+      "timestampMs": 14870,
+      "confidence": 0.9
+    },
+    {
+      "text": " video.",
+      "startMs": 14967,
+      "endMs": 15088,
+      "timestampMs": 15028,
+      "confidence": 0.9
+    }
+  ],
+  "waveformPeaks": [
+    0,
+    0,
+    0,
+    0.009,
+    0.463,
+    0.647,
+    0.151,
+    0.215,
+    0.709,
+    0.697,
+    0.177,
+    0.172,
+    0.698,
+    0.713,
+    0.202,
+    0.145,
+    0.647,
+    0.746,
+    0.263,
+    0.117,
+    0.596,
+    0.783,
+    0.288,
+    0.104,
+    0.546,
+    0.807,
+    0.324,
+    0.075,
+    0.514,
+    0.807,
+    0.378,
+    0.075,
+    0.469,
+    0.808,
+    0.433,
+    0.065,
+    0.435,
+    0.806,
+    0.469,
+    0.072,
+    0.385,
+    0.809,
+    0.483,
+    0.038,
+    0.002,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.276,
+    0.668,
+    0.207,
+    0.197,
+    0.744,
+    0.617,
+    0.124,
+    0.349,
+    0.777,
+    0.507,
+    0.083,
+    0.424,
+    0.815,
+    0.369,
+    0.089,
+    0.562,
+    0.771,
+    0.264,
+    0.152,
+    0.677,
+    0.691,
+    0.167,
+    0.218,
+    0.543,
+    0.646,
+    0.103,
+    0.371,
+    0.801,
+    0.454,
+    0.063,
+    0.494,
+    0.794,
+    0.331,
+    0.109,
+    0.613,
+    0.744,
+    0.218,
+    0.185,
+    0.711,
+    0.651,
+    0.163,
+    0.303,
+    0.777,
+    0.534,
+    0.081,
+    0.361,
+    0.973,
+    0.399,
+    0.086,
+    0.547,
+    0.686,
+    0.136,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.337,
+    0.619,
+    0.131,
+    0.334,
+    0.802,
+    0.444,
+    0.084,
+    0.572,
+    0.748,
+    0.22,
+    0.212,
+    0.759,
+    0.549,
+    0.085,
+    0.443,
+    0.796,
+    0.331,
+    0.136,
+    0.671,
+    0.674,
+    0.141,
+    0.31,
+    0.675,
+    0.466,
+    0.084,
+    0.553,
+    0.759,
+    0.234,
+    0.194,
+    0.783,
+    0.587,
+    0.086,
+    0.431,
+    0.798,
+    0.343,
+    0.125,
+    0.654,
+    0.692,
+    0.146,
+    0.412,
+    0.773,
+    0.471,
+    0.079,
+    0.537,
+    0.769,
+    0.24,
+    0.231,
+    0.726,
+    0.601,
+    0.095,
+    0.414,
+    0.786,
+    0.258,
+    0.006,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.089,
+    0.639,
+    0.453,
+    0.069,
+    0.419,
+    1,
+    0.465,
+    0.069,
+    0.44,
+    0.813,
+    0.423,
+    0.071,
+    0.354,
+    0.817,
+    0.412,
+    0.071,
+    0.467,
+    0.811,
+    0.397,
+    0.072,
+    0.486,
+    0.808,
+    0.372,
+    0.076,
+    0.493,
+    0.809,
+    0.368,
+    0.079,
+    0.506,
+    0.816,
+    0.349,
+    0.061,
+    0.133,
+    0.008,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.185,
+    0.734,
+    0.467,
+    0.08,
+    0.253,
+    0.678,
+    0.733,
+    0.25,
+    0.079,
+    0.464,
+    0.823,
+    0.53,
+    0.11,
+    0.202,
+    0.682,
+    0.767,
+    0.308,
+    0.063,
+    0.398,
+    0.809,
+    0.593,
+    0.137,
+    0.154,
+    0.502,
+    0.304,
+    0.007,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

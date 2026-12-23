@@ -1,0 +1,5 @@
+Turn any reference video style into clean, voiceover synced animation.
+First analyze your reference style, next sync your voiceover beats, and Remotion renders crisp motion graphics.
+Every cut uses zero drift transitions, word level karaoke captions, and a live audio reactive waveform.
+Achieve one hundred percent deterministic frame accuracy across landscape and vertical shorts.
+Drop your reference video and voiceover to generate your next animated video.

@@ -1,0 +1,3 @@
+# Drop your reference videos (.mp4, .mov, .webm) into this folder.
+# Then extract a reusable style profile with:
+#   npm run analyze:ref -- references/videos/<your-video>.mp4 <style-name>

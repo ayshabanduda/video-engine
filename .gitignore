@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build & Remotion output
+out/
+dist/
+build/
+.remotion/
+
+# Logs & caches
+*.log
+npm-debug.log*
+.DS_Store
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+
+# Generated scratch frames (keep style profiles, ignore huge raw renders unless explicitly added)
+references/styles/*/frames/*.png
+out/*.mp4
+out/*.webm
+out/*.mov

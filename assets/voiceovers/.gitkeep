@@ -1,0 +1,3 @@
+# Drop your uploaded voiceover files (.mp3, .wav, .m4a) here or inside public/audio/<project-name>/.
+# Then sync a voiceover to a project with:
+#   npm run sync:audio -- assets/voiceovers/<file>.mp3 --project <project-name>
